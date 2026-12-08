@@ -104,10 +104,9 @@ public final class DrawNumberSwingView implements DrawNumberView {
             }
             case YOU_WON -> plainMessage(res.getDescription() + NEW_GAME);
             case YOU_LOST -> showMessageDialog(
-                frame,
-                res.getDescription() + NEW_GAME, "Lost",
-                JOptionPane.WARNING_MESSAGE
-            );
+                    frame,
+                    res.getDescription() + NEW_GAME, "Lost",
+                    JOptionPane.WARNING_MESSAGE);
         }
         controller.resetGame();
     }
